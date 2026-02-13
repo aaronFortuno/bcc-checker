@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "BCC Checker",
+  "version": "1.0",
+  "description": "Aviso de seguridad para envíos masivos en Gmail",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://mail.google.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
